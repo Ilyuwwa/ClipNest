@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Build files
+.build/
+DerivedData/
+*.dSYM
+
+# Temporary files
+*.swp
+*~
