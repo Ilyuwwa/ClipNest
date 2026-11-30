@@ -21,7 +21,7 @@ ClipNest does **not** copy or duplicate your media files. It displays paths to t
 3. Open Terminal and run:
 
 ```bash
-bash ~/Downloads/ClipNest_v1.2.9/install.command
+bash ~/Downloads/ClipNest/install.command
 ```
 
 You will be able to update ClipNest from the application itself when the update is available.
