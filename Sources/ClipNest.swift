@@ -82,8 +82,8 @@ final class ClipboardStore: NSObject, ObservableObject {
         // Capture screenshots and images, too; save the originals as PNG files.
         var imageData = board.data(forType: .png)
         if imageData == nil, let image = NSImage(pasteboard: board),
-           let tiff = image.tiffRepresentation,
-           let bitmap = NSBitmapImageRep(data: tiff) {
+            let tiff = image.tiffRepresentation,
+            let bitmap = NSBitmapImageRep(data: tiff) {
             imageData = bitmap.representation(using: .png, properties: [:])
         }
         if let data = imageData, !data.isEmpty, data.count <= maximumImageBytes {
@@ -1449,8 +1449,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, NSPo
 
     @objc private func otherApplicationActivated(_ notification: Notification) {
         guard popover.isShown,
-              let app = notification.userInfo?[NSWorkspace.applicationUserInfoKey] as? NSRunningApplication,
-              app.processIdentifier != ProcessInfo.processInfo.processIdentifier else { return }
+            let app = notification.userInfo?[NSWorkspace.applicationUserInfoKey] as? NSRunningApplication,
+            app.processIdentifier != ProcessInfo.processInfo.processIdentifier else { return }
         // The user changed apps; this does not fire on normal SwiftUI button clicks.
         popover.performClose(nil)
     }
