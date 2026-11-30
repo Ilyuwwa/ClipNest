@@ -16,7 +16,7 @@ ClipNest does **not** copy or duplicate your media files. It displays paths to t
 
 ## Installation
 
-1. ## [Download ClipNest]([https://github.com/Ilyuwwa/ClipNest/releases/latest/download/ClipNest.zip](https://github.com/Ilyuwwa/ClipNest/archive/refs/tags/ClipNest.zip)
+1. ## [Download ClipNest](https://github.com/Ilyuwwa/ClipNest/releases/latest/download/ClipNest.zip](https://github.com/Ilyuwwa/ClipNest/archive/refs/tags/ClipNest.zip)
 2. Extract `ClipNest.zip` into your Downloads folder. The extracted folder is named `ClipNest`.
 3. Open Terminal and run:
 
