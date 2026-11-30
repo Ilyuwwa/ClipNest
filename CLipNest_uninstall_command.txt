@@ -1,0 +1,4 @@
+If you cannot open uninstall.command
+Here is the command to paste in console to delete ClipNest:
+
+bash ~/Downloads/ClipNest/uninstall.command

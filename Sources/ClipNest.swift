@@ -49,10 +49,10 @@ final class ClipboardStore: NSObject, ObservableObject {
         loadHistory()
 
         timer = Timer.scheduledTimer(timeInterval: 0.65,
-                                     target: self,
-                                     selector: #selector(checkClipboard),
-                                     userInfo: nil,
-                                     repeats: true)
+                                    target: self,
+                                    selector: #selector(checkClipboard),
+                                    userInfo: nil,
+                                    repeats: true)
         timer?.tolerance = 0.1
     }
 
@@ -115,8 +115,8 @@ final class ClipboardStore: NSObject, ObservableObject {
         }
 
         entries.insert(ClipEntry(id: id, kind: kind, text: text,
-                                 imageFilename: filename, fingerprint: fingerprint,
-                                 createdAt: Date(), isPinned: false), at: 0)
+                                imageFilename: filename, fingerprint: fingerprint,
+                                createdAt: Date(), isPinned: false), at: 0)
         sortEntries()
         trimHistory()
         saveHistory()
@@ -127,7 +127,7 @@ final class ClipboardStore: NSObject, ObservableObject {
         if entry.kind == .text {
             board.writeObjects([entry.text as NSString])
         } else if let filename = entry.imageFilename,
-                  let image = NSImage(contentsOf: directory.appendingPathComponent(filename)) {
+                let image = NSImage(contentsOf: directory.appendingPathComponent(filename)) {
             board.writeObjects([image])
         }
         lastChangeCount = board.changeCount
@@ -290,7 +290,7 @@ final class ShortcutController: ObservableObject {
     init() {
         let defaults = UserDefaults.standard
         if defaults.object(forKey: "ClipNest.shortcut.keyCode") != nil,
-           defaults.object(forKey: "ClipNest.shortcut.modifiers") != nil {
+            defaults.object(forKey: "ClipNest.shortcut.modifiers") != nil {
             shortcut = ShortcutCombination(
                 keyCode: UInt32(defaults.integer(forKey: "ClipNest.shortcut.keyCode")),
                 modifiers: UInt32(defaults.integer(forKey: "ClipNest.shortcut.modifiers")),
@@ -1494,7 +1494,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, NSPo
 
     private func installHotKeyEventHandler() {
         var eventType = EventTypeSpec(eventClass: OSType(kEventClassKeyboard),
-                                      eventKind: UInt32(kEventHotKeyPressed))
+                                    eventKind: UInt32(kEventHotKeyPressed))
         let callback: EventHandlerUPP = { _, _, userData in
             guard let userData = userData else { return noErr }
             let delegate = Unmanaged<AppDelegate>.fromOpaque(userData).takeUnretainedValue()
