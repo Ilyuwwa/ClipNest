@@ -31,3 +31,5 @@ You will be able to update ClipNest from the application itself when the update 
 Access to certain folders may be restricted by macOS **Privacy & Security** settings. ClipNest uses the standard macOS folder picker to add folders, so no administrator password is required for that action.
 
 Download metadata may be lost when files are extracted from archives or converted to another format. In those cases, use **Add Folder** to include the files.
+
+<img width="1046" height="1242" alt="photo_2026-11-30 12 07 23" src="https://github.com/user-attachments/assets/8f7f40bb-9ab6-4249-9f41-35e2dbc15aa4" />
