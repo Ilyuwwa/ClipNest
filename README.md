@@ -14,7 +14,7 @@ ClipNest automatically includes:
 
 ClipNest does **not** copy or duplicate your media files. It displays paths to the original files. The search field at the top filters the list, and the refresh button scans for files again.
 
-<img width="366" height="435" alt="photo_2026-11-30 12 07 23" src="https://github.com/user-attachments/assets/8f7f40bb-9ab6-4249-9f41-35e2dbc15aa4" />
+<img width="366" height="435" alt="photo_2026-11-30 12 12 57" src="https://github.com/user-attachments/assets/e8f28e8f-ec79-4208-9ce7-53e3b21cfea1" />
 
 ## Installation
 
